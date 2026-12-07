@@ -9,6 +9,15 @@
 
 ---
 
+## TÀI LIỆU THUYẾT TRÌNH & VIDEO HƯỚNG DẪN DEMO
+
+* **📊 Slide thuyết trình (PowerPoint):** [`docs/SOA.26-38_SEMINAR_SOA.pptx`](./docs/SOA.26-38_SEMINAR_SOA.pptx)
+* **📄 Slide thuyết trình (PDF - Xem trực tiếp trên GitHub):** [`docs/SOA.26-38_SEMINAR_SOA.pdf`](./docs/SOA.26-38_SEMINAR_SOA.pdf)
+* **🎬 Video hướng dẫn sử dụng mã nguồn & Demo (YouTube):** <!-- TODO: Dán link YouTube của nhóm vào đây sau khi quay --> [🔗 Xem Video Hướng Dẫn & Demo trên YouTube (Đang cập nhật link)](https://youtu.be/REPLACE_WITH_YOUTUBE_LINK)
+* **🔗 GitHub Repository:** [https://github.com/nhduck/GMAIL-SMTP-SERVICE](https://github.com/nhduck/GMAIL-SMTP-SERVICE)
+
+---
+
 ## BẢNG PHÂN CÔNG CÔNG VIỆC CỦA NHÓM SOA.26-38
 
 | Thành viên | Trách nhiệm chính | Module phụ trách |
@@ -91,12 +100,18 @@ npm test            # Kiểm thử 5 bộ chỉ tiêu SLA < 45ms, Queue, DLQ, Ci
 ## CẤU TRÚC THƯ MỤC DỰ ÁN
 
 ```
-d:\STUDY\SOA\Seminar\GmailSMTP/
+GMAIL-SMTP-SERVICE/
+├── docs/                                # Tài liệu & Slide thuyết trình Seminar
+│   ├── SOA.26-38_SEMINAR_SOA.pptx       # Slide thuyết trình gốc (PowerPoint - 21 slides)
+│   └── SOA.26-38_SEMINAR_SOA.pdf        # Slide thuyết trình bản PDF (xem trực tiếp trên GitHub)
+├── demo/                                # Trang demo kiểm thử nhanh REST API (/demo/index.html)
 ├── demo-app/                            # Ứng dụng nghiệp vụ Quản lý nghỉ phép (Cổng 4000)
 │   ├── public/                          # Giao diện Portal nhân viên & trang xác nhận dự phòng
 │   ├── mailer.js                        # Client gọi Email Service Gateway qua chuẩn REST API
 │   ├── server.js                        # Máy chủ nghiệp vụ & Webhook Consumer (nhận sự kiện Reply)
 │   └── store.js                         # Quản lý người dùng, OTP 5m, đơn nghỉ phép & quyết định
+├── scripts/                             # Script điều phối khởi chạy đa tiến trình
+│   └── run-demo.js                      # Khởi chạy song song Email Gateway (:3000) & Leave App (:4000)
 ├── src/                                 # Email Gateway Service (Cổng 3000)
 │   ├── api/                             # Controllers xử lý REST API & Webhook
 │   │   ├── config.controller.js         # API cấu hình chế độ Sandbox/Live & đồng bộ IMAP
@@ -125,6 +140,9 @@ d:\STUDY\SOA\Seminar\GmailSMTP/
 │   ├── queue-benchmark.test.js          # Benchmark 5 bài test cốt lõi (SLA, DLQ, Circuit Breaker)
 │   └── stress-test.js                   # Stress test 100 requests đồng thời đo độ trễ
 ├── .env.example                         # Mẫu khai báo biến môi trường (GMAIL, TTL, API_KEY, WEBHOOK)
+├── Dockerfile                           # Đóng gói container chạy hệ thống
+├── docker-compose.yml                   # Khởi chạy nhanh toàn hệ thống qua Docker Compose
+├── Gmail-SMTP-Service.postman_collection.json # Bộ Postman Collection kiểm thử toàn bộ API
 ├── package.json                         # Quản lý thư viện và script thực thi
 ├── demo.bat                             # Script 1-click chạy đồng thời toàn bộ Demo trên Windows
 ├── demo.sh                              # Script 1-click chạy đồng thời toàn bộ Demo trên macOS / Linux

@@ -40,6 +40,12 @@ async function sleep(ms) {
   return new Promise(resolve => setTimeout(resolve, ms));
 }
 
+function futureDate(offsetDays) {
+  const d = new Date();
+  d.setDate(d.getDate() + offsetDays);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+
 async function startServers() {
   const isEmailUp = await isPortResponding(EMAIL_PORT);
   if (!isEmailUp) {
@@ -139,8 +145,8 @@ async function runE2ETest() {
         'Authorization': `Bearer ${sessionToken}`
       },
       body: JSON.stringify({
-        startDate: '2026-11-01',
-        endDate: '2026-11-03',
+        startDate: futureDate(1),
+        endDate: futureDate(3),
         days: 3,
         reason: '<script>alert("hack")</script>Nghỉ phép cá nhân',
         managerEmail
@@ -217,8 +223,8 @@ Vào Th 5, 29 thg 10, 2026 lúc 10:00 TMT Company <sandbox@demo.local> đã vi�
         'Authorization': `Bearer ${sessionToken}`
       },
       body: JSON.stringify({
-        startDate: '2026-11-10',
-        endDate: '2026-11-12',
+        startDate: futureDate(5),
+        endDate: futureDate(7),
         days: 2,
         reason: 'Nghỉ du lịch cá nhân',
         managerEmail
@@ -254,8 +260,8 @@ Vào Th 5, 29 thg 10, 2026 lúc 10:00 TMT Company <sandbox@demo.local> đã vi�
         'Authorization': `Bearer ${sessionToken}`
       },
       body: JSON.stringify({
-        startDate: '2026-11-15',
-        endDate: '2026-11-16',
+        startDate: futureDate(10),
+        endDate: futureDate(11),
         days: 1,
         reason: 'Nghỉ giải quyết việc riêng',
         managerEmail
