@@ -13,7 +13,7 @@
 
 * **📊 Slide thuyết trình (PowerPoint):** [`docs/SOA.26-38_SEMINAR_SOA.pptx`](./docs/SOA.26-38_SEMINAR_SOA.pptx)
 * **📄 Slide thuyết trình (PDF - Xem trực tiếp trên GitHub):** [`docs/SOA.26-38_SEMINAR_SOA.pdf`](./docs/SOA.26-38_SEMINAR_SOA.pdf)
-* **🎬 Video hướng dẫn sử dụng mã nguồn & Demo (YouTube):** <!-- TODO: Dán link YouTube của nhóm vào đây sau khi quay --> [🔗 Xem Video Hướng Dẫn & Demo trên YouTube (Đang cập nhật link)](https://youtu.be/REPLACE_WITH_YOUTUBE_LINK)
+* **🎬 Video hướng dẫn sử dụng mã nguồn & Demo (YouTube):** [▶️ Xem Video Hướng Dẫn & Demo trên YouTube](https://youtu.be/DbMmHbJP9m0)
 * **🔗 GitHub Repository:** [https://github.com/nhduck/GMAIL-SMTP-SERVICE](https://github.com/nhduck/GMAIL-SMTP-SERVICE)
 
 ---
@@ -148,6 +148,7 @@ GMAIL-SMTP-SERVICE/
 ├── demo.sh                              # Script 1-click chạy đồng thời toàn bộ Demo trên macOS / Linux
 ├── start.bat                            # Script 1-click khởi chạy Email Gateway trên Windows
 ├── start.sh                             # Script 1-click khởi chạy Email Gateway trên macOS / Linux
+├── VIDEO_DEMO_LINK.txt                  # Liên kết nhanh tới Video Demo YouTube, GitHub & Slide
 └── README.md                            # Hướng dẫn sử dụng và tài liệu kỹ thuật
 ```
 
