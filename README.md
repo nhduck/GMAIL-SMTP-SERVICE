@@ -13,7 +13,7 @@
 
 * **📊 Slide thuyết trình (PowerPoint):** [`docs/SOA.26-38_SEMINAR_SOA.pptx`](./docs/SOA.26-38_SEMINAR_SOA.pptx)
 * **📄 Slide thuyết trình (PDF - Xem trực tiếp trên GitHub):** [`docs/SOA.26-38_SEMINAR_SOA.pdf`](./docs/SOA.26-38_SEMINAR_SOA.pdf)
-* **🎬 Video hướng dẫn sử dụng mã nguồn & Demo (YouTube):** *Đang hoàn thiện hậu kỳ — link video sẽ được cập nhật trực tiếp tại [GitHub Repository](https://github.com/nhduck/GMAIL-SMTP-SERVICE) trước ngày 27/12/2026.*
+* **🎬 Video hướng dẫn sử dụng mã nguồn & Demo (YouTube):** [▶️ Xem Video Hướng Dẫn & Demo trên YouTube](https://youtu.be/DbMmHbJP9m0)
 * **🔗 GitHub Repository:** [https://github.com/nhduck/GMAIL-SMTP-SERVICE](https://github.com/nhduck/GMAIL-SMTP-SERVICE)
 
 ---
