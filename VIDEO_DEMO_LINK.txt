@@ -1,0 +1,26 @@
+======================================================================
+SEMINAR MÔN KIẾN TRÚC HƯỚNG DỊCH VỤ (SOA) - ĐẠI HỌC TÔN ĐỨC THẮNG (TDTU)
+======================================================================
+
+Nhóm thực hiện : SOA.26-38
+Thành viên     :
+  - 524H0032 - Trương Minh Thành
+  - 524H0010 - Ngô Huỳnh Đức
+  - 524H0008 - Lâm Tấn Đạt
+
+Chủ đề Seminar : Email Service Integration (Gmail SMTP Outbound & IMAP Inbound Hai Chiều)
+
+----------------------------------------------------------------------
+1. LINK VIDEO HƯỚNG DẪN SỬ DỤNG MÃ NGUỒN & DEMO (YOUTUBE):
+   https://youtu.be/DbMmHbJP9m0
+
+2. LINK GITHUB REPOSITORY:
+   https://github.com/nhduck/GMAIL-SMTP-SERVICE
+
+3. SLIDE THUYẾT TRÌNH (ĐÍNH KÈM TRONG REPO & FILE ZIP):
+   - Bản PowerPoint (.pptx): docs/SOA.26-38_SEMINAR_SOA.pptx
+   - Bản PDF (.pdf)        : docs/SOA.26-38_SEMINAR_SOA.pdf
+
+4. HƯỚNG DẪN CHẠY NHANH:
+   Xem chi tiết trong file README.md
+======================================================================

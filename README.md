@@ -148,6 +148,7 @@ GMAIL-SMTP-SERVICE/
 ├── demo.sh                              # Script 1-click chạy đồng thời toàn bộ Demo trên macOS / Linux
 ├── start.bat                            # Script 1-click khởi chạy Email Gateway trên Windows
 ├── start.sh                             # Script 1-click khởi chạy Email Gateway trên macOS / Linux
+├── VIDEO_DEMO_LINK.txt                  # Liên kết nhanh tới Video Demo YouTube, GitHub & Slide
 └── README.md                            # Hướng dẫn sử dụng và tài liệu kỹ thuật
 ```
 
